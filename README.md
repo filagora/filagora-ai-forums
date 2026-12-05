@@ -92,6 +92,8 @@ that key's whole array.
 
 Extend through documented contracts, events and registries. Anything not documented is `@internal`.
 
+Step-by-step guides: [let the chat find earlier threads](docs/let-the-chat-find-earlier-threads.md) and [offer thread assist to staff](docs/offer-thread-assist-to-staff.md).
+
 ## Testing
 
 ```bash
